@@ -1,9 +1,0 @@
-{
-    "files.associations": {
-        "*.dbclient-js": "javascript",
-        "*.sqlbook": "sql",
-        "*.ndjson": "jsonl",
-        "*.rmd": "markdown",
-        "map": "cpp"
-    }
-}
